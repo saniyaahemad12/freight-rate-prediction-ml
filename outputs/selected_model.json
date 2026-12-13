@@ -1,0 +1,16 @@
+{
+    "selected_model": "Log-target Random Forest",
+    "target_transform": "log1p",
+    "prediction_inverse_transform": "expm1",
+    "validation_split": "January-August train, September-October validation",
+    "features": [
+        "distance",
+        "weight",
+        "month",
+        "day_of_week",
+        "day_of_month",
+        "pickup",
+        "delivery",
+        "equipment"
+    ]
+}
