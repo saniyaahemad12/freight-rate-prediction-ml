@@ -181,9 +181,9 @@ Only the shipment date changes across these 31 inputs.
 
 ## December Prediction Visualization
 
-The official assessment scorer generates the December prediction chart:
+The official assessment scorer generates the December prediction chart.
 
-`scorer_results/candidate_december.png`
+![December 2025 Predicted Freight Rates](scorer_results/candidate_december.png)
 
 The chart visualizes the predicted freight rate for each day of December 2025 while keeping the shipment characteristics fixed.
 
